@@ -2,7 +2,7 @@ import app from './app.js';
 import { connectDB } from './config/db.js';
 import 'dotenv/config';
 
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.APP_PORT || 8050;
 
 const start = async () => {
   try {
@@ -11,7 +11,7 @@ const start = async () => {
     
     // Потім запускаємо сервер
     app.listen(PORT, () => {
-      console.log(`🚀 Server started on port ${PORT}`);
+      console.log(`Server started on port ${PORT}`);
     });
   } catch (e) {
     console.error(e);
